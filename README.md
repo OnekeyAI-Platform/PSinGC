@@ -1,1 +1,10 @@
-# PSinGC
+# Multimodal integration of preoperative contrast-enhanced CT and postoperative whole-slide histopathology for prognostic assessment in gastric cancer
+
+## Abstract
+
+Background: Prognostic stratification remains challenging in gastric cancer (GC) because substantial heterogeneity persists even among patients with similar clinicopathological stages. Therefore, developing a prognostic model integrating macro- and micro-level multimodal information is of particular importance.
+Methods: This multicenter retrospective study included 1,036 GC patients from two institutions. The Ningbo Second Hospital cohort was divided into a training cohort (n=564) and an internal validation cohort (n=242), while the Zhejiang Cancer Hospital cohort served as an external validation cohort (n=230). A habitat-based radiomics model was derived from preoperative CT, and a multi-instance learning-based (MIL--based) pathomics model was generated from postoperative whole-slide images. Both models and clinicopathological variables were integrated using Cox proportional hazards models to predict overall survival (OS). Model performance was assessed using the C-index, time-dependent ROC curves, and calibration analysis.
+Results: The combined multimodal model achieved the best prognostic performance across all cohorts, with C-index values of 0.837, 0.824, and 0.826 in the training, internal validation, and external validation cohorts, respectively. For 3-year OS prediction, the AUCs were 0.923, 0.868, and 0.914; for 5-year OS, 0.890, 0.864, and 0.900; and for 7-year OS, 0.855, 0.858, and 0.866. The combined multimodal model showed superior prognostic performance to the habitat-based radiomics model, MIL-based pathomics model, and clinical model in all cohorts.
+Conclusion: This multimodal model integrating CT habitat radiomics, pathomics, and clinicopathological variables provided robust survival prediction in GC and may support individualized postoperative risk stratification.
+Keywords: gastric cancer; multimodal model; habitat radiomics; pathomics; prognosis
+
